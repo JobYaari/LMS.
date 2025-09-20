@@ -1,0 +1,54 @@
+[
+  
+  {
+    "id": "zserXul06Ak",
+    "title": "Assignment 1",
+    "short": "Your first Assignment",
+    "description": "This is the first practice Assignment which you have to do",
+    "resources": [
+      { "name": "Exercise 1 PDF", "link": "files/ex1.pdf" },
+      { "name": "Reference Guide", "link": "https://jobyaari.com/" }
+    ],
+    "quiz": "#",
+    "announcements": [
+  { "text": "Submit assignments within a day.", "type": "warning" },
+  { "text": "Watch this after assignment 1 is done.", "type": "info" },
+  { "text": "System downtime tomorrow at 10AM.", "type": "urgent" }
+]
+  },
+
+   {
+    "id": "KfmR6FntUEg",
+    "title": "Assignment 1",
+    "short": "Your first Assignment",
+    "description": "This is the first practice Assignment which you have to do",
+    "resources": [
+      { "name": "Exercise 1 PDF", "link": "files/ex1.pdf" },
+      { "name": "Reference Guide", "link": "https://jobyaari.com/" }
+    ],
+    "quiz": "#",
+    "announcements": [
+  { "text": "Submit assignments within a day.", "type": "warning" },
+  { "text": "Watch this after assignment 1 is done.", "type": "info" },
+  { "text": "System downtime tomorrow at 10AM.", "type": "urgent" }
+]
+  },
+
+   {
+    "id": "svCXOYNg-Og",
+    "title": "Assignment 1",
+    "short": "Your first Assignment",
+    "description": "This is the first practice Assignment which you have to do",
+    "resources": [
+      { "name": "Exercise 1 PDF", "link": "files/ex1.pdf" },
+      { "name": "Reference Guide", "link": "https://jobyaari.com/" }
+    ],
+    "quiz": "#",
+    "announcements": [
+  { "text": "Submit assignments within a day.", "type": "warning" },
+  { "text": "Watch this after assignment 1 is done.", "type": "info" },
+  { "text": "System downtime tomorrow at 10AM.", "type": "urgent" }
+]
+  }
+
+]

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>LMS - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===== Navbar / Header ===== -->
+  <header class="navbar">
+    <h1>JobYaari LMS</h1>
+    <nav>
+      <a href="#"></a> 
+    </nav>
+  </header>
+
+  <!-- ===== Announcement Section ===== -->
+<section class="announcement">
+  <h2>📢 Announcements</h2>
+  <div class="carousel">
+    <div class="carousel-inner" id="announcementContainer">
+      <!-- Announcements will load here -->
+    </div>
+    <button class="carousel-btn prev" onclick="prevAnnouncement()">❮</button>
+    <button class="carousel-btn next" onclick="nextAnnouncement()">❯</button>
+  </div>
+</section>
+
+  <!-- ===== Common Resources Section ===== -->
+  <section class="resources">
+    <h2>📂 Common Resources</h2>
+    <div class="resource-links">
+      <a href="https://developer.mozilla.org/" target="_blank">MDN Docs</a>
+      <a href="https://www.w3schools.com/" target="_blank">W3Schools</a>
+      <a href="https://stackoverflow.com/" target="_blank">StackOverflow</a>
+    </div>
+  </section>
+
+  <!-- ===== Video Grid ===== -->
+  <main>
+    <h2 class="section-title">🎥 Learning Modules</h2>
+    <div class="video-grid" id="videoGrid">
+      <!-- Video cards auto-generated from JSON -->
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 JobYaari LMS | Designed for Training</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

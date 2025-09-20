@@ -1,0 +1,270 @@
+/* ===== General Reset ===== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', sans-serif; background: #f5f7fb; color: #333; }
+
+/* ===== Navbar (Cool Glassmorphism Style) ===== */
+.navbar {
+  background: #333;
+  color: white;
+  padding: 1em 2em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 0 0 0px 0px;   /* rounded bottom edges */
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar h1 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+}
+
+.navbar h1::before {
+  content: "🎓";   /* icon for LMS branding */
+  font-size: 1.5rem;
+}
+
+.navbar nav a {
+  color: white;
+  margin-left: 1.5em;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.navbar nav a:hover {
+  color: #ffe082; /* warm accent on hover */
+}
+
+/* ===== Body Background ===== */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(120deg, #f5f7fb, #eef2ff, #f3e8ff);
+  color: #333;
+  min-height: 100vh;
+}
+
+section, .video-grid, .video-container, .side-box {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+
+/* ===== Sections ===== */
+.announcement, .resources {
+  background: white;
+  margin: 1em auto;
+  padding: 1em;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 900px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.resource-links a {
+  display: inline-block;
+  margin: 0.5em;
+  padding: 0.5em 1em;
+  background: #4f46e5;
+  color: white;
+  border-radius: 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.resource-links a:hover { background: #6d28d9; }
+
+/* ===== Video Grid ===== */
+.section-title { text-align: center; margin: 1em 0; }
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.2em;
+  padding: 1em;
+  max-width: 1100px;
+  margin: auto;
+}
+.video-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: transform 0.3s;
+  overflow: hidden;
+}
+.video-card img { width: 100%; border-bottom: 2px solid #eee; }
+.video-card h3 { margin: 0.5em; }
+.video-card p { margin: 0.5em; color: #666; }
+.video-card:hover { transform: scale(1.05); }
+
+/* ===== Video Page ===== */
+.video-page { display: flex; flex-wrap: wrap; padding: 1em; gap: 1.2em; }
+.video-container { flex: 3; min-width: 60%; background: white; border-radius: 12px; padding: 1em; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+.sidebar { flex: 1; min-width: 250px; }
+.side-box {
+  background: white;
+  margin-bottom: 1em;
+  padding: 1em;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.description { margin-top: 1em; margin-bottom: 1.5em;  font-size: 0.95rem; color: #444; }
+
+/* ===== Buttons ===== */
+.btn-primary {
+  background: #4f46e5;
+  color: white;
+  padding: 0.7em 1.5em;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn-primary:hover { background: #6d28d9; }
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 1em;
+  background: #333;
+  color: white;
+  margin-top: 2em;
+}
+
+/* ===== Announcement Carousel ===== */
+.carousel {
+  position: relative;
+  overflow: hidden;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carousel-inner {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  width: 100%;
+}
+
+.carousel-item {
+  min-width: 100%;
+  text-align: center;
+  font-size: 1rem;
+  color: #333;
+  padding: 0.5em;
+}
+
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #4f46e5;
+  color: white;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 0.3em 0.6em;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+.carousel-btn:hover { background: #6d28d9; }
+.carousel-btn.prev { left: 10px; }
+.carousel-btn.next { right: 10px; }
+
+.carousel-item a {
+  font-weight: bold;
+  color: #4f46e5;
+}
+.carousel-item a:hover {
+  text-decoration: underline;
+  color: #6d28d9;
+}
+
+/* ===== Resource & Quiz Panel Styling ===== */
+.resources ul,
+.quiz ul {
+  list-style: none;              /* remove default bullets */
+  margin: 0;
+  padding: 0.5em 0 0 0.8em;      /* indent neatly inside the box */
+}
+
+.resources ul li::before {
+  content: "📎 ";                /* paperclip icon for resources */
+  margin-right: 5px;
+  color: #4f46e5;                /* theme color */
+}
+
+.quiz ul li::before {
+  content: "📝 ";                /* notebook icon for quizzes */
+  margin-right: 5px;
+  color: #16a34a;                /* green accent for quiz */
+}
+
+/* ===== Interactive Hover Effect ===== */
+.resources, .quiz, .side-box {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.resources:hover, .quiz:hover, .side-box:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+/* .announcements ul {
+  list-style: none;
+  padding: 0.5em 0 0 0.8em;
+}
+
+.announcements ul li::before {
+  content: "🔔 ";
+  margin-right: 5px;
+  color: #e11d48; /* red accent */
+  
+
+/* General announcement styles */
+.announcements ul {
+  list-style: none;
+  padding: 0.5em 0 0 0.8em;
+  margin: 0;
+}
+.announcements ul li {
+  margin-bottom: 0.6em;
+  line-height: 1.4;
+  padding: 0.4em 0.6em;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+/* Info */
+.announcement-info {
+  background: #ecfdf5;
+  color: #047857;
+}
+.announcement-info::before {
+  content: "🟢 ";
+}
+
+/* Warning */
+.announcement-warning {
+  background: #fff7ed;
+  color: #b45309;
+}
+.announcement-warning::before {
+  content: "🟠 ";
+}
+
+/* Urgent */
+.announcement-urgent {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+.announcement-urgent::before {
+  content: "🔴 ";
+}

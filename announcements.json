@@ -1,0 +1,15 @@
+[
+  { "text": "🚀 Welcome to the LMS! New employees orientation starts Monday 9 AM." },
+  { 
+    "text": "📂 Complete your first assignment by Friday.", 
+    "link": "https://yourcompany.com/assignments" 
+  },
+  { 
+    "text": "🎉 Congratulations to Team Alpha for finishing training early!", 
+    "link": "https://yourcompany.com/teams/alpha" 
+  },
+  { 
+    "text": "🔔 HR notice: Submit your ID documents this week.", 
+    "link": "https://yourcompany.com/hr-forms" 
+  }
+]
