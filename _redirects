@@ -1,0 +1,13 @@
+# Clean URLs for LMS
+
+# Homepage
+/        /index.html   200
+
+# Video page
+/video   /video.html   200
+
+# Quiz page
+/quiz    /quiz.html    200
+
+# (Optional) Any other .html pages → access without .html
+/*       /:splat.html  200
